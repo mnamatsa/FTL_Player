@@ -18,8 +18,9 @@
 !/helper/deno.json
 !/helper/deno.lock
 
-# the browser extension
+# the browser extension (Brave/Chrome, Firefox)
 !/extension/
+!/extension-firefox/
 
 # the small test tools and the Qt download script (not Qt, Deno, mpv, Python themselves)
 !/tools/
