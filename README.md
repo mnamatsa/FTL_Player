@@ -15,7 +15,7 @@ and run `FTL Player.exe`. Settings, subscriptions and history are kept in the `D
 - Several windows in one process; background windows can stay unloaded to save memory
 - Description and comment links and timestamps, likes, comments with replies
 - Shutdown timer (shut down, sleep, hibernate, pause, close …), rebindable hotkeys, dark and light themes
-- Browser extension "Open in FTL Player" (`extension/`, load it unpacked in Brave or Chrome)
+- Browser extension "Open in FTL Player" (`extension/`, load it unpacked in Brave or Chrome; Firefox version in `extension-firefox/`, signed by uploading it as a zip on the AMO Developer Hub)
 - Import / export of subscriptions (FreeTube .db, .csv, .opml, .json)
 
 ## Building from a fresh clone
@@ -43,6 +43,7 @@ keep a copy and put it in `downloads/mpv-dev.7z` when it is gone.
 |---|---|
 | `src/` | Qt/QML app (C++17, Qt 6.11). `mpvitem.*` embeds libmpv, `src/mpv/osc.lua` is mpv's controller with FTL changes |
 | `helper/` | Deno helper: YouTube lookups, local stream proxy, PO token (`potoken.ts`); versions pinned in `deno.json` |
-| `extension/` | Browser extension "Open in FTL Player" |
+| `extension/` | Browser extension "Open in FTL Player" (Brave, Chrome) |
+| `extension-firefox/` | The same for Firefox (event page; link item shown from `onShown`, see `background.js`) |
 | `tools/` | Setup and test scripts |
 | `NOTES.md` | Design notes: how playback and each feature work and why, and the testing hooks |
